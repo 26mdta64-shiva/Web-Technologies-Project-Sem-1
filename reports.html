@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports | Student Record Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="reports" data-requires-auth="true">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">UA</span>
+        <div>
+          <p class="brand-name">University Administration</p>
+          <p class="brand-caption">Student information services</p>
+        </div>
+      </div>
+      <p class="side-label">Workspace</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="dashboard.html"><span class="nav-icon" aria-hidden="true">D</span>Dashboard</a>
+        <a href="add-record.html"><span class="nav-icon" aria-hidden="true">+</span>Add record</a>
+        <a href="view-records.html"><span class="nav-icon" aria-hidden="true">R</span>Student records</a>
+        <a href="reports.html" class="active" aria-current="page"><span class="nav-icon" aria-hidden="true">F</span>Reports & follow-up</a>
+        <a href="academic-insight.html"><span class="nav-icon" aria-hidden="true">I</span>Academic insight</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <button type="button" class="sidebar-logout" data-logout>Sign out</button>
+    </aside>
+    <div class="app-main">
+      <header class="topbar">
+        <p class="topbar-title">Student information services</p>
+        <div class="topbar-context">
+          <span>Faculty workspace</span>
+          <span class="user-chip"><span class="user-avatar" aria-hidden="true">F</span>Faculty administrator</span>
+        </div>
+      </header>
+
+      <main class="page-container">
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow">Reports</span>
+            <h1>Reports & follow-up</h1>
+            <p class="page-intro">Review current academic summaries and document student support actions.</p>
+          </div>
+        </div>
+    <section id="reportSummary" class="dashboard-grid" aria-label="Report summary"></section>
+
+    <section class="card">
+      <div class="card-heading">
+        <div>
+          <h2>Department performance & intervention report</h2>
+          <p>Compare assessment volume, student reach, average marks and support follow-up by department.</p>
+        </div>
+      </div>
+      <div class="table-scroll" role="region" aria-label="Department-wise performance and intervention report" tabindex="0">
+        <table class="preview-table">
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Assessments</th>
+              <th>Unique students</th>
+              <th>Average marks</th>
+              <th>Interventions</th>
+              <th>Open / in progress</th>
+              <th>Completed</th>
+              <th>Overdue follow-ups</th>
+            </tr>
+          </thead>
+          <tbody id="departmentRecordsTable">
+            <tr><td colspan="8">Loading department reports...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-heading">
+        <div>
+          <h2>Intervention summary</h2>
+          <p>Current workload by status and intervention type.</p>
+        </div>
+      </div>
+      <div id="interventionSummaryCards" class="dashboard-grid" aria-label="Intervention status summary"></div>
+      <div class="table-scroll" role="region" aria-label="Interventions by type" tabindex="0">
+        <table class="preview-table">
+          <thead>
+            <tr><th>Intervention type</th><th>Total</th><th>Open</th><th>In progress</th><th>Completed</th></tr>
+          </thead>
+          <tbody id="interventionTypeTable">
+            <tr><td colspan="5">Loading intervention summary...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Intervention Follow-Up</h2>
+      <form id="interventionForm" class="intervention-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="rollNumber">Student Roll Number *</label>
+            <input type="text" id="rollNumber" name="rollNumber" required>
+          </div>
+          <div class="form-group">
+            <label for="subjectName">Subject</label>
+            <input type="text" id="subjectName" name="subjectName" placeholder="Optional subject">
+          </div>
+          <div class="form-group">
+            <label for="interventionType">Intervention Type *</label>
+            <input type="text" id="interventionType" name="interventionType" required>
+          </div>
+          <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status" name="status">
+              <option value="Open">Open</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="notes">Notes *</label>
+            <textarea id="notes" name="notes" rows="3" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="followUpDate">Follow-up Date</label>
+            <input type="date" id="followUpDate" name="followUpDate">
+          </div>
+        </div>
+        <p id="interventionMessage" class="message" aria-live="polite"></p>
+        <div class="button-row">
+          <button type="submit" class="btn">Save Support Action</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Intervention Log</h2>
+      <div class="table-scroll" role="region" aria-label="Intervention log" tabindex="0">
+        <table class="preview-table">
+          <thead>
+            <tr>
+              <th>Roll</th>
+              <th>Subject</th>
+              <th>Type</th>
+              <th>Notes</th>
+              <th>Status</th>
+              <th>Follow-up</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="interventionTable">
+            <tr><td colspan="7">Loading interventions...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="validate.js"></script>
+</body>
+</html>

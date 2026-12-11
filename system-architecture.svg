@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" role="img" aria-labelledby="title desc">
+  <title id="title">Student Record Management System Architecture</title>
+  <desc id="desc">System architecture showing browser pages, Node.js server, protected API routes, session management, and JSON data storage for the Student Record Management application.</desc>
+
+  <defs>
+    <style>
+      .title { font: 700 32px 'Segoe UI', Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 600 18px 'Segoe UI', Arial, sans-serif; fill: #44506b; }
+      .label { font: 600 20px 'Segoe UI', Arial, sans-serif; fill: #1d2a3a; }
+      .small { font: 500 15px 'Segoe UI', Arial, sans-serif; fill: #374151; }
+      .box { fill: #eef6ff; stroke: #2a6fdb; stroke-width: 2.5; rx: 18; }
+      .box-alt { fill: #edf9ef; stroke: #2e8b57; stroke-width: 2.5; rx: 18; }
+      .box-strong { fill: #fdf3e7; stroke: #d2872d; stroke-width: 2.5; rx: 18; }
+      .box-dark { fill: #f3f4f6; stroke: #4b5563; stroke-width: 2.5; rx: 18; }
+      .arrow { stroke: #2a6fdb; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .arrow-green { stroke: #2e8b57; stroke-width: 3; fill: none; marker-end: url(#arrowheadGreen); }
+      .arrow-gold { stroke: #d2872d; stroke-width: 3; fill: none; marker-end: url(#arrowheadGold); }
+      .connect { stroke: #4b5563; stroke-width: 2.5; fill: none; marker-end: url(#arrowheadGray); }
+      .chip { fill: #ffffff; stroke: #b8c5d8; stroke-width: 1.5; rx: 10; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#2a6fdb"/>
+    </marker>
+    <marker id="arrowheadGreen" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#2e8b57"/>
+    </marker>
+    <marker id="arrowheadGold" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#d2872d"/>
+    </marker>
+    <marker id="arrowheadGray" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#4b5563"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1500" height="980" fill="#f8fafc"/>
+  <text x="750" y="58" text-anchor="middle" class="title">Student Record Management System Architecture</text>
+  <text x="750" y="92" text-anchor="middle" class="subtitle">Faculty-facing academic record, dashboard, insights, and intervention tracking workflow</text>
+
+  <!-- Client Layer -->
+  <rect x="40" y="150" width="430" height="690" class="box"/>
+  <text x="255" y="185" text-anchor="middle" class="label">1. Client / Browser Layer</text>
+
+  <rect x="75" y="220" width="360" height="118" class="box-alt"/>
+  <text x="255" y="255" text-anchor="middle" class="label">Faculty Dashboard</text>
+  <text x="255" y="285" text-anchor="middle" class="small">index.html</text>
+  <text x="255" y="310" text-anchor="middle" class="small">Login / authentication screen</text>
+
+  <rect x="75" y="365" width="360" height="122" class="box-alt"/>
+  <text x="255" y="400" text-anchor="middle" class="label">Assessment &amp; Records</text>
+  <text x="255" y="430" text-anchor="middle" class="small">add-record.html</text>
+  <text x="255" y="455" text-anchor="middle" class="small">view-records.html</text>
+
+  <rect x="75" y="515" width="360" height="145" class="box-alt"/>
+  <text x="255" y="550" text-anchor="middle" class="label">Academic Views</text>
+  <text x="255" y="580" text-anchor="middle" class="small">dashboard.html</text>
+  <text x="255" y="605" text-anchor="middle" class="small">reports.html</text>
+  <text x="255" y="630" text-anchor="middle" class="small">academic-insight.html</text>
+
+  <rect x="75" y="690" width="360" height="110" class="box-strong"/>
+  <text x="255" y="725" text-anchor="middle" class="label">Browser Logic</text>
+  <text x="255" y="755" text-anchor="middle" class="small">validate.js</text>
+  <text x="255" y="780" text-anchor="middle" class="small">Client-side validation, UI updates, fetch calls</text>
+
+  <!-- Server Layer -->
+  <rect x="520" y="150" width="440" height="690" class="box-strong"/>
+  <text x="740" y="185" text-anchor="middle" class="label">2. Application Server</text>
+
+  <rect x="560" y="220" width="360" height="520" class="box-dark"/>
+  <text x="740" y="255" text-anchor="middle" class="label">Node.js HTTP Server</text>
+  <text x="740" y="285" text-anchor="middle" class="small">server.js</text>
+
+  <rect x="590" y="315" width="300" height="72" class="chip"/>
+  <text x="740" y="348" text-anchor="middle" class="small">Route handling</text>
+  <text x="740" y="369" text-anchor="middle" class="small">GET / POST / PUT APIs</text>
+
+  <rect x="590" y="405" width="300" height="72" class="chip"/>
+  <text x="740" y="438" text-anchor="middle" class="small">Authentication</text>
+  <text x="740" y="459" text-anchor="middle" class="small">Login, session cookies, CSRF</text>
+
+  <rect x="590" y="495" width="300" height="72" class="chip"/>
+  <text x="740" y="528" text-anchor="middle" class="small">Validation</text>
+  <text x="740" y="549" text-anchor="middle" class="small">Student records, dates, marks, duplicates</text>
+
+  <rect x="590" y="585" width="300" height="72" class="chip"/>
+  <text x="740" y="618" text-anchor="middle" class="small">Analytics &amp; Insights</text>
+  <text x="740" y="639" text-anchor="middle" class="small">Dashboard, reports, warnings</text>
+
+  <!-- Data Layer -->
+  <rect x="1030" y="150" width="430" height="690" class="box-alt"/>
+  <text x="1245" y="185" text-anchor="middle" class="label">3. Persistence &amp; Session Layer</text>
+
+  <rect x="1065" y="230" width="360" height="150" class="box-dark"/>
+  <text x="1245" y="265" text-anchor="middle" class="label">JSON Data Store</text>
+  <text x="1245" y="300" text-anchor="middle" class="small">records.json</text>
+  <text x="1245" y="325" text-anchor="middle" class="small">interventions.json</text>
+  <text x="1245" y="350" text-anchor="middle" class="small">curriculum.json</text>
+
+  <rect x="1065" y="430" width="360" height="120" class="box-dark"/>
+  <text x="1245" y="465" text-anchor="middle" class="label">Server Memory</text>
+  <text x="1245" y="500" text-anchor="middle" class="small">appState.records</text>
+  <text x="1245" y="525" text-anchor="middle" class="small">appState.interventions</text>
+  <text x="1245" y="550" text-anchor="middle" class="small">sessions map + CSRF tokens</text>
+
+  <rect x="1065" y="590" width="360" height="180" class="box-strong"/>
+  <text x="1245" y="625" text-anchor="middle" class="label">Protected API &amp; Data Actions</text>
+  <text x="1245" y="660" text-anchor="middle" class="small">/api/login</text>
+  <text x="1245" y="685" text-anchor="middle" class="small">/api/session</text>
+  <text x="1245" y="710" text-anchor="middle" class="small">/api/records</text>
+  <text x="1245" y="735" text-anchor="middle" class="small">/api/dashboard</text>
+  <text x="1245" y="760" text-anchor="middle" class="small">/api/reports, /api/academic-insight, /api/interventions</text>
+
+  <!-- Arrows -->
+  <path d="M 435 280 L 520 280" class="arrow"/>
+  <text x="470" y="260" text-anchor="middle" class="small">HTTP requests</text>
+
+  <path d="M 435 430 L 520 430" class="arrow-green"/>
+  <text x="470" y="410" text-anchor="middle" class="small">Record create / search</text>
+
+  <path d="M 435 590 L 520 590" class="arrow-gold"/>
+  <text x="470" y="570" text-anchor="middle" class="small">Dashboard + insight fetches</text>
+
+  <path d="M 960 440 L 1030 440" class="arrow"/>
+  <text x="995" y="420" text-anchor="middle" class="small">Persist / retrieve</text>
+
+  <path d="M 960 580 L 1030 580" class="connect"/>
+  <text x="995" y="562" text-anchor="middle" class="small">Session state</text>
+
+  <path d="M 740 740 L 740 820" class="arrow-green"/>
+  <text x="760" y="790" text-anchor="start" class="small">Data validation + summary generation</text>
+
+  <!-- Footer note -->
+  <rect x="540" y="875" width="420" height="45" class="chip"/>
+  <text x="750" y="904" text-anchor="middle" class="small">Architecture summary: browser UI → protected HTTP APIs → Node.js processing → JSON files + in-memory sessions</text>
+</svg>

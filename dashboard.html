@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Student Record Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard" data-requires-auth="true">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">UA</span>
+        <div>
+          <p class="brand-name">University Administration</p>
+          <p class="brand-caption">Student information services</p>
+        </div>
+      </div>
+      <p class="side-label">Workspace</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="dashboard.html" class="active" aria-current="page"><span class="nav-icon" aria-hidden="true">D</span>Dashboard</a>
+        <a href="add-record.html"><span class="nav-icon" aria-hidden="true">+</span>Add record</a>
+        <a href="view-records.html"><span class="nav-icon" aria-hidden="true">R</span>Student records</a>
+        <a href="reports.html"><span class="nav-icon" aria-hidden="true">F</span>Reports & follow-up</a>
+        <a href="academic-insight.html"><span class="nav-icon" aria-hidden="true">I</span>Academic insight</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <button type="button" class="sidebar-logout" data-logout>Sign out</button>
+    </aside>
+    <div class="app-main">
+      <header class="topbar">
+        <p class="topbar-title">Student information services</p>
+        <div class="topbar-context">
+          <span>Faculty workspace</span>
+          <span class="user-chip"><span class="user-avatar" aria-hidden="true">F</span>Faculty administrator</span>
+        </div>
+      </header>
+
+      <main class="page-container">
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow">Overview</span>
+            <h1>Dashboard</h1>
+            <p class="page-intro">A current view of student records, academic review and faculty follow-up.</p>
+          </div>
+        </div>
+    <section class="dashboard-grid">
+      <div class="metric-card">
+        <strong data-metric="totalStudents">0</strong>
+        <span>Unique students</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="totalAssessmentRecords">0</strong>
+        <span>Total assessments</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="averageMarks">N/A</strong>
+        <span>Average marks</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="studentsRequiringAcademicReview">0</strong>
+        <span>Students requiring academic review</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="subjectWisePerformance">0</strong>
+        <span>Subject summaries</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="studentsWithDecliningRecordedResults">0</strong>
+        <span>Students with declining trends</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="totalInterventions">0</strong>
+        <span>Total interventions</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="openInterventions">0</strong>
+        <span>Active interventions</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="completedInterventions">0</strong>
+        <span>Completed interventions</span>
+      </div>
+      <div class="metric-card">
+        <strong data-metric="overdueFollowUps">0</strong>
+        <span>Overdue follow-ups</span>
+      </div>
+    </section>
+
+    <section class="card content-stack">
+      <div class="card-heading">
+        <div>
+          <h2>Subject-wise performance</h2>
+          <p>Average marks are calculated from saved assessment records.</p>
+        </div>
+      </div>
+      <div id="performanceChart" class="chart-list" aria-label="Subject performance chart"></div>
+      <div class="table-scroll" role="region" aria-label="Subject performance data" tabindex="0">
+        <table class="preview-table">
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Subject</th>
+              <th>Assessments</th>
+              <th>Average Marks</th>
+            </tr>
+          </thead>
+          <tbody id="subjectPerformanceTable">
+            <tr><td colspan="4">Loading performance data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="validate.js"></script>
+</body>
+</html>

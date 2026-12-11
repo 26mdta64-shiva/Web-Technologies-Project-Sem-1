@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Student Record Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <section class="auth-brand-panel" aria-label="University portal">
+    <div class="brand-lockup">
+      <span class="brand-mark" aria-hidden="true">UA</span>
+      <div>
+        <p class="brand-name">University Administration</p>
+        <p class="brand-caption">Student information services</p>
+      </div>
+    </div>
+    <div class="auth-brand-copy">
+      <span class="eyebrow">Academic services portal</span>
+      <h1>Student records, managed with clarity.</h1>
+      <p>Access academic records, review performance trends and coordinate timely student support from one secure faculty workspace.</p>
+    </div>
+    <p class="auth-footer">Authorized faculty access · Student Record Management</p>
+  </section>
+
+  <main class="auth-form-panel">
+    <div class="auth-container">
+      <section class="login-card">
+        <span class="eyebrow">Welcome back</span>
+        <h2>Sign in to your account</h2>
+        <p class="subtitle">Use your faculty administrator credentials to continue.</p>
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter username"
+            autocomplete="username"
+            aria-describedby="usernameError"
+            required
+          >
+          <small id="usernameError" class="field-error" aria-live="polite"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+            autocomplete="current-password"
+            aria-describedby="passwordError"
+            required
+          >
+          <small id="passwordError" class="field-error" aria-live="polite"></small>
+        </div>
+
+        <p id="loginMessage" class="message" aria-live="polite"></p>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+        <p class="demo-note">
+          Sign-in credentials are configured for this server. Contact your system administrator if you need access.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <script src="validate.js"></script>
+</body>
+</html>

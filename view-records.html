@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Records | Student Record Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="view-records" data-requires-auth="true">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true">UA</span>
+        <div>
+          <p class="brand-name">University Administration</p>
+          <p class="brand-caption">Student information services</p>
+        </div>
+      </div>
+      <p class="side-label">Workspace</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a href="dashboard.html"><span class="nav-icon" aria-hidden="true">D</span>Dashboard</a>
+        <a href="add-record.html"><span class="nav-icon" aria-hidden="true">+</span>Add record</a>
+        <a href="view-records.html" class="active" aria-current="page"><span class="nav-icon" aria-hidden="true">R</span>Student records</a>
+        <a href="reports.html"><span class="nav-icon" aria-hidden="true">F</span>Reports & follow-up</a>
+        <a href="academic-insight.html"><span class="nav-icon" aria-hidden="true">I</span>Academic insight</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <button type="button" class="sidebar-logout" data-logout>Sign out</button>
+    </aside>
+    <div class="app-main">
+      <header class="topbar">
+        <p class="topbar-title">Student information services</p>
+        <div class="topbar-context">
+          <span>Faculty workspace</span>
+          <span class="user-chip"><span class="user-avatar" aria-hidden="true">F</span>Faculty administrator</span>
+        </div>
+      </header>
+
+      <main class="page-container">
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow">Records</span>
+            <h1>Student records</h1>
+            <p class="page-intro">Search, filter and review saved student assessments.</p>
+          </div>
+          <div class="page-actions">
+            <a class="btn" href="add-record.html">Add a record</a>
+          </div>
+        </div>
+    <section class="card">
+      <div class="card-heading">
+        <div>
+          <h2>Assessment records</h2>
+          <p>Use filters together to narrow the saved records list.</p>
+        </div>
+      </div>
+      <div class="table-toolbar">
+        <input id="recordSearch" class="search-control" type="search" placeholder="Search by student, roll, subject or assessment" aria-label="Search student records">
+        <select id="recordSort" class="sort-control" aria-label="Sort records">
+          <option value="date-desc">Newest first</option>
+          <option value="date-asc">Oldest first</option>
+          <option value="student-asc">Student name A to Z</option>
+          <option value="roll-asc">Roll number A to Z</option>
+          <option value="marks-desc">Marks high to low</option>
+          <option value="marks-asc">Marks low to high</option>
+        </select>
+      </div>
+      <div class="filter-panel">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="filterDepartment">Department</label>
+            <select id="filterDepartment">
+              <option value="">All departments</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="filterSemester">Semester</label>
+            <select id="filterSemester" disabled>
+              <option value="">All semesters</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="filterSubject">Subject</label>
+            <select id="filterSubject" disabled>
+              <option value="">All subjects</option>
+            </select>
+          </div>
+        </div>
+        <div class="button-row">
+          <button type="button" id="clearFilters" class="btn btn-secondary">Reset filters</button>
+        </div>
+      </div>
+      <p id="recordsMessage" class="helper-text" aria-live="polite">Loading saved records...</p>
+      <div id="savedRecords"></div>
+    </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="validate.js"></script>
+</body>
+</html>

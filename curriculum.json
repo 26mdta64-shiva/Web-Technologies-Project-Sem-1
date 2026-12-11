@@ -1,0 +1,70 @@
+{
+  "CSE": {
+    "1": ["Engineering Mathematics I", "Programming for Problem Solving", "Engineering Physics"],
+    "2": ["Engineering Mathematics II", "Data Structures", "Digital Design"],
+    "3": ["Discrete Mathematics", "Object-Oriented Programming", "Computer Organization"],
+    "4": ["Design and Analysis of Algorithms", "Database Management Systems", "Operating Systems"],
+    "5": ["Computer Networks", "Web Technologies", "Software Engineering"],
+    "6": ["Machine Learning", "Compiler Design", "Cloud Computing"],
+    "7": ["Artificial Intelligence", "Information Security", "Distributed Systems"],
+    "8": ["Project Work", "Internship", "Advanced Computing Elective"]
+  },
+  "ISE": {
+    "1": ["Engineering Mathematics I", "Programming for Problem Solving", "Engineering Physics"],
+    "2": ["Engineering Mathematics II", "Data Structures", "Digital Design"],
+    "3": ["Discrete Mathematics", "Object-Oriented Programming", "Software Engineering"],
+    "4": ["Design and Analysis of Algorithms", "Database Management Systems", "Operating Systems"],
+    "5": ["Computer Networks", "Web Technologies", "Information Systems"],
+    "6": ["Machine Learning", "Cloud Computing", "Data Warehousing"],
+    "7": ["Artificial Intelligence", "Information Security", "Distributed Systems"],
+    "8": ["Project Work", "Internship", "Enterprise Applications"]
+  },
+  "ECE": {
+    "1": ["Engineering Mathematics I", "Engineering Physics", "Basic Electrical Engineering"],
+    "2": ["Engineering Mathematics II", "Electronic Devices", "Digital System Design"],
+    "3": ["Signals and Systems", "Analog Electronic Circuits", "Network Analysis"],
+    "4": ["Digital Signal Processing", "Microcontrollers", "Electromagnetic Waves"],
+    "5": ["Computer Networks", "VLSI Design", "Control Systems"],
+    "6": ["Embedded Systems", "Communication Systems", "Internet of Things"],
+    "7": ["Wireless Communication", "Antenna Engineering", "Digital Image Processing"],
+    "8": ["Project Work", "Internship", "Advanced Communication Elective"]
+  },
+  "EEE": {
+    "1": ["Engineering Mathematics I", "Engineering Physics", "Basic Electrical Engineering"],
+    "2": ["Engineering Mathematics II", "Circuit Theory", "Digital System Design"],
+    "3": ["Electrical Machines I", "Signals and Systems", "Analog Electronics"],
+    "4": ["Electrical Machines II", "Power Systems I", "Power Electronics"],
+    "5": ["Control Systems", "Electrical Measurements", "Microcontrollers"],
+    "6": ["Power Systems II", "Renewable Energy Systems", "Electric Drives"],
+    "7": ["High Voltage Engineering", "Smart Grid Technologies", "Protection Systems"],
+    "8": ["Project Work", "Internship", "Advanced Power Systems Elective"]
+  },
+  "ME": {
+    "1": ["Engineering Mathematics I", "Engineering Physics", "Engineering Mechanics"],
+    "2": ["Engineering Mathematics II", "Engineering Thermodynamics", "Engineering Materials"],
+    "3": ["Fluid Mechanics", "Manufacturing Processes", "Mechanics of Materials"],
+    "4": ["Machine Design I", "Heat Transfer", "Theory of Machines"],
+    "5": ["Machine Design II", "Internal Combustion Engines", "Metrology and Measurements"],
+    "6": ["Finite Element Methods", "Refrigeration and Air Conditioning", "Industrial Engineering"],
+    "7": ["Computer-Aided Manufacturing", "Renewable Energy Systems", "Automobile Engineering"],
+    "8": ["Project Work", "Internship", "Advanced Manufacturing Elective"]
+  },
+  "Civil": {
+    "1": ["Engineering Mathematics I", "Engineering Physics", "Engineering Mechanics"],
+    "2": ["Engineering Mathematics II", "Building Materials", "Surveying"],
+    "3": ["Strength of Materials", "Fluid Mechanics", "Structural Analysis I"],
+    "4": ["Geotechnical Engineering", "Concrete Technology", "Hydraulics"],
+    "5": ["Design of Concrete Structures", "Transportation Engineering", "Environmental Engineering"],
+    "6": ["Design of Steel Structures", "Water Resources Engineering", "Construction Management"],
+    "7": ["Earthquake Engineering", "Advanced Foundation Engineering", "Remote Sensing and GIS"],
+    "8": ["Project Work", "Internship", "Advanced Structural Engineering Elective"]
+  },
+  "BCA": {
+    "1": ["Programming in C", "Computer Fundamentals", "Mathematics for Computing I"],
+    "2": ["Data Structures", "Digital Electronics", "Mathematics for Computing II"],
+    "3": ["Object-Oriented Programming", "Database Management Systems", "Computer Networks"],
+    "4": ["Web Technologies", "Operating Systems", "Software Engineering"],
+    "5": ["Java Programming", "Python Programming", "Cloud Computing"],
+    "6": ["Mobile Application Development", "Information Security", "Project Work"]
+  }
+}

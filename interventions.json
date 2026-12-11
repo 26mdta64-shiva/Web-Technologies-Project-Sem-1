@@ -1,0 +1,14 @@
+[
+  {
+    "id": "0a9bb750-6780-4ce6-8649-667392eba4f6",
+    "rollNumber": "DS002",
+    "department": "",
+    "subjectName": "",
+    "interventionType": "Assesment",
+    "notes": "He needs to improve in this subject. Marks too low.",
+    "followUpDate": "2026-11-07",
+    "status": "Completed",
+    "createdAt": "2026-10-30T04:24:12.364Z",
+    "updatedAt": "2026-10-30T04:41:20.037Z"
+  }
+]
